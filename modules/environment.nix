@@ -37,7 +37,7 @@ let
               {
                 directories.${lib.head path} = {
                   content."DirectoryContentManaged" = genDir (lib.tail path) final;
-                  mode = 509;
+                  mode = 493;
                   owner = {
                     user."UserName" = "root";
                     group."GroupName" = "root";
@@ -230,7 +230,7 @@ in
   config = {
     services.file-hammer."/etc".specification = {
       directory = {
-        mode = 509;
+        mode = 493;
         owner = {
           user."UserName" = "root";
           group."GroupName" = "root";
