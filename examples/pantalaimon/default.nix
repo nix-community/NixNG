@@ -22,7 +22,12 @@ nglib.makeSystem {
         shutdownOnExit = true;
       };
 
-      nixpkgs.config.allowInsecurePredicate = pkg: lib.getName pkg == "olm";
+      nixpkgs.config.allowInsecurePredicate =
+        pkg:
+        lib.elem (lib.getName pkg) [
+          "olm"
+          "pantalaimon"
+        ];
 
       services.pantalaimon = {
         enable = true;
