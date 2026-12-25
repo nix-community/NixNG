@@ -47,7 +47,7 @@ in
     system.build.ociImage =
       let
         ociConfig = {
-          name = cfg.name;
+          name = config.networking.hostName;
           tag = "latest";
           maxLayers = 125;
 
